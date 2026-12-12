@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use DAMO, please cite it as below."
+title: "DAMO: Data Analytics for Manufacturing Ontology"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://damo-ontology.org/damo"
+repository-code: "https://github.com/yangzk/damo-ontology"
+authors:
+  - family-names: Yang
+    given-names: Zhenkai
+    affiliation: "University of Twente"
