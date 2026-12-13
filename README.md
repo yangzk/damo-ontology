@@ -13,7 +13,8 @@ Virtual Knowledge Graph over the original data sources.
 - **DAMO Data** — data sources, datasets, data elements, and a closed set of data categories that link data to the entities it describes.
 - **DAMO** — umbrella ontology importing both modules.
 
-All terms share the namespace `https://damo-ontology.org/damo#` (preferred prefix `damo`).
+All terms share the namespace `https://w3id.org/damo#` (preferred prefix `damo`).
+The permanent identifier of the ontology is https://w3id.org/damo.
 
 ## Standards alignment
 
